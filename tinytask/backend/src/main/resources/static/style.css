@@ -1,0 +1,10 @@
+/* Un cursor más intuitivo para los elementos clicables */
+.task-title, .btn-toggle, .btn-delete {
+    cursor: pointer;
+}
+
+/* Estilo para tareas completadas (HU-03) */
+.task-item.done .task-title {
+    text-decoration: line-through;
+    color: #6c757d; /* Color gris de Bootstrap */
+}
